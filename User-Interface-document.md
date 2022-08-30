@@ -4,7 +4,7 @@ We collect all UI related widget information here, all the Collegenius UI start 
 The widget type in Collegenius can be simply categorized into several type.
 You can find all UI related widget inside lib/ui folder :
 
-* Common widgets
+* [Common widgets](https://github.com/nightlan1015297/collegenius/wiki/Common-widget)
 * Views
 * Pages
 
