@@ -1,1 +1,1 @@
-Collegenius develop team
+[name=Collegenius develop team]
