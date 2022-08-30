@@ -1,4 +1,4 @@
-# User Interface document
+# Content
 
 We collect all UI related widget information here, all the Collegenius UI start from here.
 The widget type in Collegenius can be simply categorized into several type.
